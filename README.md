@@ -22,7 +22,7 @@
 
 ## 安装
 
-从 [Releases](https://github.com/WL20250603/danmu-print-assistant/releases/latest) 下载 `弹幕打印助手_安装包_V0.0.27.exe`，双击安装：
+从 [Releases](https://github.com/WL20250603/danmu-print-assistant/releases/latest) 下载 `danmu-print-assistant-setup-V0.0.27.exe`，双击安装：
 
 - 安装到 `%LOCALAPPDATA%\Programs\弹幕打印助手`，无需管理员权限；
 - 自动创建桌面快捷方式、开始菜单快捷方式与「应用和功能」卸载项；
@@ -30,7 +30,7 @@
 
 > 安装包未做代码签名，Windows SmartScreen 可能提示“未知发布者”；点“更多信息 → 仍要运行”即可。
 
-也可以直接下载便携版 `弹幕打印助手.exe` 运行（用户数据保存在 exe 同级的 `用户数据` 文件夹）。
+也可以直接下载便携版 `danmu-print-assistant-portable-V0.0.27.exe`（运行后即「弹幕打印助手」）使用，用户数据保存在 exe 同级的 `用户数据` 文件夹。
 
 ## 使用
 
