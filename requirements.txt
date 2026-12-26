@@ -1,0 +1,8 @@
+PyQt6>=6.6
+Pillow>=10.0
+pywin32>=306
+websocket-client>=1.7
+mini-racer>=0.12
+psutil>=5.9
+# 仅开发/打包需要
+pyinstaller>=6.0
