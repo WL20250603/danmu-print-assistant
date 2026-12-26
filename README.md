@@ -102,6 +102,6 @@ docs/screenshots/            界面截图
 
 ## 许可与致谢
 
-- 本项目以 **GPL-3.0** 许可发布，详见 [LICENSE](LICENSE)。
+- 本项目以 **GNU AGPL-3.0** 许可发布，详见 [LICENSE](LICENSE)。
 - 签名脚本 `src/danmu/assets/sign.js` 来自开源项目 [saermart/DouyinLiveWebFetcher](https://github.com/saermart/DouyinLiveWebFetcher)，遵循 GPL-3.0；详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 - 依赖：PyQt6、Pillow、pywin32、websocket-client、psutil、mini-racer。
